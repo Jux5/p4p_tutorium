@@ -1,3 +1,5 @@
-git switch level_0
+mkdir , this will create a direcotry
+nvim filename, this wile create a file called filename
 
-this changes the branch
+git add, for adding changes
+git commit, for commiting them
