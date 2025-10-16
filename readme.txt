@@ -1,8 +1,10 @@
-THIS IS level_1
+THIS IS level_2
 
-hello_world.py needs your help
-python3 hello_world.py
+Lets greate your own branch.
+Createa a brachn with your name
+switch to it
+and try to get the message you wrote in level_0
 
-don't forget commiting
+Your goal is to have your own branch with the file from level_0
 
-when you done switch to level_2
+If you have it, commit and push

@@ -1,4 +1,7 @@
-Should we use quotes like " ?
+git branch, creates a branch
+git switch, switches to the branch
+git merge <branch_name>, merges the branch into the current one
+git push wil try to push, but commit first !!!
 
 git add, for adding changes
 git commit, for commiting them
