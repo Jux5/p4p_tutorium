@@ -1,5 +1,4 @@
-mkdir , this will create a direcotry
-nvim filename, this wile create a file called filename
+Should we use quotes like " ?
 
 git add, for adding changes
 git commit, for commiting them

@@ -1,9 +1,8 @@
-THIS IS level_0
+THIS IS level_1
 
-Can you create a file where you write something inside a folder?
-remeber what you write there
+hello_world.py needs your help
+python3 hello_world.py
 
-remeber to add, commit
+don't forget commiting
 
-
-switch to level_1
+when you done switch to level_2
